@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <img src="image/zaid.png" alt="" class="logo">
+        <ul>
+            <li>Home</li>
+            <li>Menu</li>
+            <li>Contact</li>
+        </ul>
+        <button class="order-btn-nav" onclick="openOrder()">Order Now</button>
+    </nav>
+
+    <!-- ===== FOOD SECTION ===== -->
+    <section class="container">
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+            <h3>Chicken Burger</h3>
+            <div class="ingredients">Chicken, Bun, Cheese, Mayo, Lettuce</div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65">
+            <h3>Pizza</h3>
+            <div class="ingredients">Dough, Cheese, Chicken, Sauce</div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+            <h3>Pasta</h3>
+            <div class="ingredients">Cream, Pasta, Garlic, Herbs</div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+            <h3>BBQ Platter</h3>
+            <div class="ingredients">BBQ Chicken, Sauce, Fries</div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141">
+            <h3>Sandwich</h3>
+            <div class="ingredients">Bread, Chicken, Cheese, Veggies</div>
+        </div>
+
+        <div class="food-card">
+            <img src="image/f.png">
+            <h3>French Fries</h3>
+            <div class="ingredients">Potato, Salt, Oil</div>
+        </div>
+
+    </section>
+    <div class="order-box" id="orderBox">
+        <div class="order-content">
+            <button class="close-btn" onclick="closeOrder()">X</button>
+
+            <h3>Your Order</h3>
+
+            <select id="orderSelect">
+                <option value="">Select Dish</option>
+                <option value="Chicken Burger">Chicken Burger</option>
+                <option value="Pizza">Pizza</option>
+                <option value="Pasta">Pasta</option>
+                <option value="BBQ Platter">BBQ Platter</option>
+                <option value="Sandwich">Sandwich</option>
+                <option value="French Fries">French Fries</option>
+            </select>
+
+            <button class="submit-btn" onclick="addOrder()">Add Order</button>
+
+            <ul id="orderList"></ul>
+
+            <h4>Total: Rs <span id="totalPrice">0</span></h4>
+            <button class="submit-btn" onclick="submitOrder()">Submit Order</button>
+        </div>
+
+
+    </div>
+
+<div class="success-popup" id="successPopup">
+    <div class="success-box">
+        <h3>✅ Order Submitted</h3>
+        <p>Your order has been submitted successfully!</p>
+        <button onclick="closeSuccess()">OK</button>
+    </div>
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
